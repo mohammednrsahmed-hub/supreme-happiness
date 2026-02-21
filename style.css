@@ -1,0 +1,109 @@
+*{
+  margin: 0 0 0 0;
+  padding: 0;
+  box-sizing: border-box;
+ul{
+list-style: none;
+
+}
+a{
+  text-decoration: none;
+  
+}
+#navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: red;
+  
+}
+#navbar ul{
+  display: flex;
+
+}
+#navbar img{
+  height: 4vh;
+}
+nav ul li a{
+  padding: 10px 5px;
+  font-weight:500 ;
+  color: black;
+}
+
+/*Home start*/
+#Home{
+  display: flex;
+  justify-content: space-between;
+  height: 300px;
+background-image: url(لوجو.jpg);
+.contanier a{
+    background: red;
+    color: peru;
+    align-items: center;
+    justify-content: center;
+    margin: 114px;
+    
+  }
+  
+
+}
+#Home img{
+  height: 35%;
+  width: 115px;
+}
+.contanier h1{
+  color: ;
+ margin-left: 90px;
+ 
+}
+/*homr end*/
+#minuo{
+
+ 
+  
+}
+#minuo img{
+ height: 20vh; 
+  width: 122px;
+justify-content: center;
+  
+}
+#minuo h1{
+  color: #000;
+
+  
+}
+a{
+  color: red;
+  
+}
+a :hover{
+  color: green;
+  font-size: 432px;
+
+}
+/*minuo end*/
+
+
+
+
+
+#conted{
+margin-top: 22px;
+ justify-content: space-around;
+ align-content: center;
+}
+
+#About img{
+  height: 90px;
+  width: 60x;
+}
+#Conted{
+  
+  background: burlywood;
+}
+
+
+
+
+
